@@ -3,6 +3,8 @@
 Ashley Brown's QB-SIM01 is a reproducible, local classical simulation of a three-qubit Grover search circuit.
 It builds a phase oracle and diffuser, applies two Grover iterations, and verifies every one of the eight three-bit marked targets.
 
+[Watch the 62-second simulation demo](https://github.com/QB-HEAD01/QuantumP1/releases/tag/qb-sim01-video-v1)
+
 ## Scientific result
 
 The exact ideal statevector prediction is 121/128 = 94.53125% marked-state probability for each target.
